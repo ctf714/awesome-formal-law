@@ -1959,5 +1959,15 @@
   "archived": false,
   "language": "Java"
  },
- "_checked": "2026-12-10"
+ "_checked": "2026-12-10",
+ "ctf714/lean-china-law": {
+  "full_name": "ctf714/lean-china-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-11",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "language": "Lean"
+ }
 }

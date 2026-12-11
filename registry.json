@@ -968,6 +968,13 @@
    "covers": "Chinese statute law: deontic logic, evidence, periods and argument, about 680 Lean files"
   },
   {
+   "repo": "ctf714/lean-china-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China",
+   "covers": "Central PRC statutes, administrative regulations and judicial interpretations; Legislation Law hierarchy and proved faults"
+  },
+  {
    "repo": "laubeing-droid/juris-calculus",
    "section": "approach",
    "covers": "A replayable legal reasoning kernel, built on legal-math-modeling",
